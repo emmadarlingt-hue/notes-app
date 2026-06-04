@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Notes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="app">
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <h1>Notes</h1>
+          <button class="new-btn" onclick="newNote()">+</button>
+        </div>
+        <div id="notesList"></div>
+      </div>
+      <div class="editor">
+        <div class="editor-header">
+          <input type="text" id="noteTitle" placeholder="Title..." />
+          <button class="delete-btn" onclick="deleteNote()">Delete</button>
+        </div>
+        <textarea id="noteBody" placeholder="Start writing..."></textarea>
+        <div class="editor-footer">
+  <span id="wordCount">0 words</span>
+  <div class="save-row">
+    <span id="savedMsg" class="saved-msg">Saved ✓</span>
+    <button class="save-btn" onclick="saveNote()">Save</button>
+  </div>
+</div>
+    <script src="script.js"></script>
+  </body>
+</html>
